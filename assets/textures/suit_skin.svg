@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="640" height="640" shape-rendering="crispEdges">
+  <!-- Minecraft skin: white face, white hair, dark suit, red flower in pocket -->
+  <!-- Base: fully transparent, only skin regions painted -->
+
+  <!-- HEAD BLOCK (0,0)-(32,16) -->
+  <!-- top of head: hair -->
+  <rect x="8" y="0" width="8" height="8" fill="#e9e9e9"/>
+  <!-- bottom of head: skin -->
+  <rect x="16" y="0" width="8" height="8" fill="#f6f1ea"/>
+  <!-- right side of head -->
+  <rect x="0" y="8" width="8" height="8" fill="#f6f1ea"/>
+  <rect x="0" y="8" width="8" height="2" fill="#e9e9e9"/>
+  <!-- front of face -->
+  <rect x="8" y="8" width="8" height="8" fill="#f6f1ea"/>
+  <rect x="8" y="8" width="8" height="1" fill="#e9e9e9"/>
+  <rect x="8" y="9" width="1" height="3" fill="#e9e9e9"/>
+  <rect x="15" y="9" width="1" height="3" fill="#e9e9e9"/>
+  <!-- eyes: white outer, gray iris inner -->
+  <rect x="9" y="12" width="1" height="1" fill="#ffffff"/>
+  <rect x="10" y="12" width="1" height="1" fill="#3a3a44"/>
+  <rect x="13" y="12" width="1" height="1" fill="#3a3a44"/>
+  <rect x="14" y="12" width="1" height="1" fill="#ffffff"/>
+  <!-- brows -->
+  <rect x="9" y="11" width="2" height="1" fill="#dcdcdc"/>
+  <rect x="13" y="11" width="2" height="1" fill="#dcdcdc"/>
+  <!-- mouth -->
+  <rect x="11" y="14" width="2" height="1" fill="#d8b8a8"/>
+  <!-- left side of head -->
+  <rect x="16" y="8" width="8" height="8" fill="#f6f1ea"/>
+  <rect x="16" y="8" width="8" height="2" fill="#e9e9e9"/>
+  <!-- back of head -->
+  <rect x="24" y="8" width="8" height="8" fill="#f6f1ea"/>
+  <rect x="24" y="8" width="8" height="3" fill="#e9e9e9"/>
+
+  <!-- HAT OVERLAY BLOCK (32,0)-(64,16): hair fringe on front only -->
+  <rect x="40" y="8" width="8" height="1" fill="#f2f2f2"/>
+  <rect x="40" y="9" width="1" height="3" fill="#f2f2f2"/>
+  <rect x="47" y="9" width="1" height="3" fill="#f2f2f2"/>
+  <rect x="41" y="8" width="1" height="1" fill="#f8f8f8"/>
+  <rect x="43" y="8" width="1" height="1" fill="#f8f8f8"/>
+  <rect x="45" y="8" width="1" height="1" fill="#f8f8f8"/>
+
+  <!-- BODY BLOCK (16,16)-(40,32) -->
+  <!-- top / bottom of torso -->
+  <rect x="20" y="16" width="8" height="4" fill="#1a1a22"/>
+  <rect x="28" y="16" width="8" height="4" fill="#1a1a22"/>
+  <!-- right side -->
+  <rect x="16" y="20" width="4" height="12" fill="#15151c"/>
+  <!-- front: suit jacket -->
+  <rect x="20" y="20" width="8" height="12" fill="#1a1a22"/>
+  <!-- lapels slightly darker -->
+  <rect x="21" y="20" width="1" height="6" fill="#101016"/>
+  <rect x="26" y="20" width="1" height="6" fill="#101016"/>
+  <!-- white shirt column -->
+  <rect x="23" y="20" width="2" height="7" fill="#f2f2f2"/>
+  <!-- tie -->
+  <rect x="23" y="21" width="2" height="1" fill="#6e1420"/>
+  <rect x="23" y="22" width="2" height="1" fill="#8a1a28"/>
+  <!-- jacket buttons -->
+  <rect x="24" y="28" width="1" height="1" fill="#5a5a66"/>
+  <rect x="24" y="30" width="1" height="1" fill="#5a5a66"/>
+  <!-- chest pocket (viewer's left) -->
+  <rect x="21" y="26" width="3" height="1" fill="#101016"/>
+  <!-- red flower in the pocket -->
+  <rect x="21" y="24" width="1" height="1" fill="#e02030"/>
+  <rect x="22" y="24" width="1" height="1" fill="#c01826"/>
+  <rect x="21" y="25" width="1" height="1" fill="#2e7a2e"/>
+  <!-- left side -->
+  <rect x="28" y="20" width="4" height="12" fill="#15151c"/>
+  <!-- back -->
+  <rect x="32" y="20" width="8" height="12" fill="#1a1a22"/>
+  <rect x="34" y="22" width="4" height="1" fill="#101016"/>
+
+  <!-- RIGHT ARM BLOCK (40,16)-(56,32) -->
+  <rect x="40" y="16" width="16" height="16" fill="#1a1a22"/>
+  <!-- sleeve seam -->
+  <rect x="44" y="20" width="4" height="1" fill="#101016"/>
+  <!-- skin hand: bottom 3 rows of whole arm block -->
+  <rect x="40" y="29" width="16" height="3" fill="#f6f1ea"/>
+
+  <!-- RIGHT LEG BLOCK (0,16)-(16,32) -->
+  <rect x="0" y="16" width="16" height="16" fill="#14141a"/>
+  <!-- trouser crease -->
+  <rect x="4" y="20" width="4" height="1" fill="#0c0c10"/>
+  <!-- black shoes: bottom 2 rows -->
+  <rect x="0" y="30" width="16" height="2" fill="#0a0a0c"/>
+
+  <!-- LEFT LEG BLOCK (16,48)-(32,64) -->
+  <rect x="16" y="48" width="16" height="16" fill="#14141a"/>
+  <rect x="20" y="52" width="4" height="1" fill="#0c0c10"/>
+  <rect x="16" y="62" width="16" height="2" fill="#0a0a0c"/>
+
+  <!-- LEFT ARM BLOCK (32,48)-(48,64) -->
+  <rect x="32" y="48" width="16" height="16" fill="#1a1a22"/>
+  <rect x="36" y="52" width="4" height="1" fill="#101016"/>
+  <rect x="32" y="61" width="16" height="3" fill="#f6f1ea"/>
+</svg>
